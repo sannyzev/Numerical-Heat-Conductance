@@ -1,0 +1,21 @@
+# Numerical Heat Conductance - .gitignore
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*.docx
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
